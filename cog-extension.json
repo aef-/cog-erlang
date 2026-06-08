@@ -1,0 +1,7 @@
+{
+  "name": "cog-erlang",
+  "extensions": [".erl", ".hrl"],
+  "language_names": ["erlang"],
+  "args": ["--output", "{output}", "{files}"],
+  "build": "rebar3 clean && rebar3 escriptize && mkdir -p bin && cp _build/default/bin/cog-erlang bin/cog-erlang"
+}

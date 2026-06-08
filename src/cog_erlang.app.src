@@ -1,0 +1,6 @@
+{application, cog_erlang, [
+    {description, "Cog SCIP indexer for Erlang"},
+    {vsn, "0.1.0"},
+    {modules, []},
+    {applications, [kernel, stdlib]}
+]}.
